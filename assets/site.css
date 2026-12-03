@@ -228,6 +228,7 @@ p { margin: 0 0 12px; }
 .wish-status.done { color: var(--green); background: var(--green-soft); }
 .wish-status.scheduled { color: var(--blue); background: var(--blue-soft); }
 .wish-status.review { color: var(--amber); background: var(--amber-soft); }
+.wish-status.handled { color: var(--blue); background: var(--blue-soft); }
 .wish-status.queued { color: var(--muted); background: var(--gray-soft); }
 .wish-status.declined { color: var(--muted); background: var(--gray-soft); text-decoration: line-through; }
 .empty { color: var(--muted); background: var(--gray-soft); padding: 14px 16px; border-radius: 12px; }
