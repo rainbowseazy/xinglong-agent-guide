@@ -198,6 +198,18 @@ p { margin: 0 0 12px; }
 .update-head h3 { font-size: 16.5px; margin: 0; }
 .update p { margin: 8px 0 0; color: var(--sub); font-size: 14.5px; }
 .update-meta { color: var(--muted) !important; font-size: 12.5px !important; }
+.update-lead { color: var(--ink) !important; }
+.update-how { background: var(--blue-soft); border-radius: 10px; padding: 8px 12px; }
+.mini-label {
+  display: inline-block; font-size: 12px; font-weight: 600;
+  color: var(--muted); margin-right: 8px;
+}
+.update-how .mini-label { color: var(--blue); }
+.update-more { margin-top: 10px; border-top: 1px dashed var(--grid); padding-top: 8px; }
+.update-more summary { cursor: pointer; color: var(--blue); font-size: 13.5px; }
+.update-more p { color: var(--sub); font-size: 14px; }
+.update-limits { margin: 6px 0 0; padding-left: 1.2em; }
+.update-limits li { color: var(--sub); font-size: 14px; margin: 4px 0; }
 .type-badge {
   flex: none; display: inline-block; padding: 2px 8px; border-radius: 999px;
   font-size: 12px; font-weight: 600; white-space: nowrap;
