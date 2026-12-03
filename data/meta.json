@@ -1,8 +1,8 @@
 {
   "capability_count": 24,
-  "content_sha256": "39116cc52723e729860f6267e1adbc01a3e6c18425d9e456d378ab25cd2bdbbc",
+  "content_sha256": "8f554ecbc5b1ac0402afe4fe381aab41b6f1de20263359cc76ac118e78837dd2",
   "generator": "guide/1.0",
-  "input_fingerprint": "617aa8c9f5ca8cbb647ad43244476366fb5db307146a34f60b0e2ea2ca2eed39",
+  "input_fingerprint": "0aecd8b6dcdf764b35336586def62d6491ce9323bc24d85ae5d320aaaf420be7",
   "pages": [
     ".nojekyll",
     "404.html",
@@ -25,6 +25,7 @@
     "roles/remote-observe.html",
     "roles/research.html",
     "safety.html",
+    "updates.html",
     "wishes.html"
   ],
   "role_count": 8,

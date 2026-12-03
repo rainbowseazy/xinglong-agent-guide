@@ -189,6 +189,29 @@ p { margin: 0 0 12px; }
 .legend-row .wish-status { min-width: 74px; text-align: center; }
 .legend-text { color: var(--sub); font-size: 14px; }
 
+.update-list { display: grid; gap: 10px; }
+.update {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow);
+}
+.update-head { display: flex; align-items: flex-start; gap: 10px; }
+.update-head h3 { font-size: 16.5px; margin: 0; }
+.update p { margin: 8px 0 0; color: var(--sub); font-size: 14.5px; }
+.update-meta { color: var(--muted) !important; font-size: 12.5px !important; }
+.type-badge {
+  flex: none; display: inline-block; padding: 2px 8px; border-radius: 999px;
+  font-size: 12px; font-weight: 600; white-space: nowrap;
+}
+.t-new { color: var(--green); background: var(--green-soft); }
+.t-improved { color: var(--blue); background: var(--blue-soft); }
+.t-fixed { color: var(--amber); background: var(--amber-soft); }
+.t-removed, .t-update { color: var(--muted); background: var(--gray-soft); }
+.update-mini { list-style: none; margin: 0 0 12px; padding: 0; display: grid; gap: 8px; }
+.update-mini li { display: flex; gap: 12px; align-items: baseline; }
+.update-mini time { flex: none; color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.update-mini span { color: var(--sub); font-size: 14.5px; }
+.updates-teaser { background: var(--gray-soft); border-radius: var(--radius); border-top: 0; padding: 22px 18px; }
+
 .wish-list { display: grid; gap: 10px; }
 .wish {
   background: var(--panel); border: 1px solid var(--line);
