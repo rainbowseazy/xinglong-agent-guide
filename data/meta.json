@@ -1,0 +1,32 @@
+{
+  "capability_count": 24,
+  "content_sha256": "4e224cbb93ec52c156535cb777e653f2c0a776de0acb6768d4689e465d83c305",
+  "generator": "guide/1.0",
+  "input_fingerprint": "579cf7bf17744e6246801da235326c501dea1774e96d37c6677c02280e556b7f",
+  "pages": [
+    ".nojekyll",
+    "404.html",
+    "README.md",
+    "architecture.html",
+    "capabilities.html",
+    "faq.html",
+    "how-it-works.html",
+    "how-to-ask.html",
+    "index.html",
+    "push.html",
+    "robots.txt",
+    "roles/duty-astronomy.html",
+    "roles/duty-technical.html",
+    "roles/education.html",
+    "roles/observer-assistant.html",
+    "roles/observer-user.html",
+    "roles/platform-admin.html",
+    "roles/remote-observe.html",
+    "roles/research.html",
+    "safety.html"
+  ],
+  "role_count": 8,
+  "schema_version": "xlguide.site/1",
+  "source_kind": "live",
+  "source_snapshot_at": "2026-12-03T09:53:14+08:00"
+}

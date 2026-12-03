@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="100%" height="100%" fill="#fcfcfb"/>
+<text x="56" y="26.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="600" dominant-baseline="text-before-edge" fill="#898781">兴隆观测站  /  智能体使用说明  ·  示意图</text>
+<text x="56" y="56.0" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">它跑在哪里</text>
+<text x="56" y="108.0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">用户只通过微信入口访问；平台服务器在站内；数据源保持原有归属，只读不改</text>
+<polyline points="56,152 1144,152" fill="none" stroke="#e1e0d9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="56" y="200" width="220" height="460" rx="16" fill="#f2f5f9" stroke="none" stroke-width="1"/>
+<text x="76" y="218.0" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">用户侧</text>
+<text x="76" y="254.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">手机微信</text>
+<text x="76" y="280.0" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="400" dominant-baseline="text-before-edge" fill="#898781">不需要装软件</text>
+<text x="76" y="320.0" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">① 打开微信</text>
+<text x="76" y="356.0" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">② 给助手发一句话</text>
+<text x="76" y="392.0" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">③ 收到带来源的回答</text>
+<polyline points="276,430 340,430" fill="none" stroke="#2a78d6" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="340,430 330.0,425.5 330.0,434.5" fill="#2a78d6"/>
+<rect x="289.0" y="397.0" width="38.0" height="22" rx="6" fill="#fcfcfb" stroke="none" stroke-width="1"/>
+<text x="295.0" y="400.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">消息</text>
+<rect x="340" y="200" width="340" height="460" rx="16" fill="#f2f5f9" stroke="none" stroke-width="1"/>
+<text x="360" y="218.0" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">平台服务器（站内）</text>
+<rect x="360" y="258" width="300" height="80" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="376" y="268.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">微信入口</text>
+<text x="376" y="296.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">按绑定关系路由到岗位</text>
+<rect x="360" y="354" width="300" height="80" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="376" y="364.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">岗位配置</text>
+<text x="376" y="392.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">角色规则 · 能力包 · 权限</text>
+<rect x="360" y="450" width="300" height="80" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="376" y="460.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">能力执行</text>
+<text x="376" y="488.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">调用查询与计算</text>
+<rect x="360" y="546" width="300" height="80" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="376" y="556.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">会话与记录</text>
+<text x="376" y="584.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">保留上下文与交接记录</text>
+<rect x="700" y="200" width="444" height="460" rx="16" fill="#f2f5f9" stroke="none" stroke-width="1"/>
+<text x="720" y="218.0" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">站内既有服务（只读）</text>
+<rect x="720" y="256" width="192" height="108" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="732" y="266.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">值班日报</text>
+<text x="732" y="294" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">排班与当班人</text>
+<rect x="928" y="256" width="192" height="108" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="940" y="266.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">气象与全天相机</text>
+<text x="940" y="294" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">实况、预报、云量</text>
+<rect x="720" y="382" width="192" height="108" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="732" y="392.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">告警与通报</text>
+<text x="732" y="420" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">EP/SVOM、GCN</text>
+<rect x="928" y="382" width="192" height="108" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="940" y="392.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">计划邮件</text>
+<text x="940" y="420" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">目标、终端、可见性图</text>
+<rect x="720" y="508" width="192" height="108" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="732" y="518.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">观测数据</text>
+<text x="732" y="546" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">原始帧清单与数据页</text>
+<rect x="928" y="508" width="192" height="108" rx="10" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<text x="940" y="518.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">光谱处理</text>
+<text x="940" y="546" font-family="Microsoft YaHei, sans-serif" font-size="12.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">受控作业与已处理结果</text>
+<polyline points="680,430 700,430" fill="none" stroke="#1baf7a" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="700,430 690.0,425.5 690.0,434.5" fill="#1baf7a"/>
+<text x="56" y="690.0" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">数据边界：原始观测数据只读；既有处理结果不改写；外发与设备动作需人工确认。</text>
+<polyline points="56,748 1144,748" fill="none" stroke="#e1e0d9" stroke-width="1" stroke-linejoin="round"/>
+<text x="56" y="764.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="400" dominant-baseline="text-before-edge" fill="#898781">公开示意图 · 不含主机名、地址或个人信息</text>
+</svg>

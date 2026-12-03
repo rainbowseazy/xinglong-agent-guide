@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780"><rect width="100%" height="100%" fill="#fcfcfb"/>
+<text x="56" y="26.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="600" dominant-baseline="text-before-edge" fill="#898781">兴隆观测站  /  智能体使用说明  ·  示意图</text>
+<text x="56" y="56.0" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">一次提问怎么变成答案</text>
+<text x="56" y="108.0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">消息交给绑定岗位 → 调用能力 → 读取站内数据 → 带来源与时刻回答</text>
+<polyline points="56,152 1144,152" fill="none" stroke="#e1e0d9" stroke-width="1" stroke-linejoin="round"/>
+<rect x="56" y="210" width="205" height="150" rx="12" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<rect x="56" y="210" width="6" height="150" rx="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="76" y="224.0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">① 微信入口</text>
+<text x="76" y="258" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">你在微信里发一句话</text>
+<polyline points="263,285 279,285" fill="none" stroke="#898781" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="279,285 269.0,280.5 269.0,289.5" fill="#898781"/>
+<rect x="281" y="210" width="205" height="150" rx="12" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<rect x="281" y="210" width="6" height="150" rx="3" fill="#1baf7a" stroke="none" stroke-width="1"/>
+<text x="301" y="224.0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">② 平台</text>
+<text x="301" y="258" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">识别入口绑定的岗位</text>
+<polyline points="488,285 504,285" fill="none" stroke="#898781" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="504,285 494.0,280.5 494.0,289.5" fill="#898781"/>
+<rect x="506" y="210" width="205" height="150" rx="12" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<rect x="506" y="210" width="6" height="150" rx="3" fill="#eb6834" stroke="none" stroke-width="1"/>
+<text x="526" y="224.0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">③ 岗位</text>
+<text x="526" y="258" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">判断该用哪个能力</text>
+<polyline points="713,285 729,285" fill="none" stroke="#898781" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="729,285 719.0,280.5 719.0,289.5" fill="#898781"/>
+<rect x="731" y="210" width="205" height="150" rx="12" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<rect x="731" y="210" width="6" height="150" rx="3" fill="#6250d6" stroke="none" stroke-width="1"/>
+<text x="751" y="224.0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">④ 能力</text>
+<text x="751" y="258" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">去站内数据源取数</text>
+<polyline points="938,285 954,285" fill="none" stroke="#898781" stroke-width="1.6" stroke-linejoin="round"/>
+<polygon points="954,285 944.0,280.5 944.0,289.5" fill="#898781"/>
+<rect x="956" y="210" width="205" height="150" rx="12" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<rect x="956" y="210" width="6" height="150" rx="3" fill="#2a78d6" stroke="none" stroke-width="1"/>
+<text x="976" y="224.0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">⑤ 回答</text>
+<text x="976" y="258" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">整理并标明来源时刻</text>
+<polyline points="1032,392 160,392" fill="none" stroke="#0ca30c" stroke-width="1.8" stroke-linejoin="round"/>
+<polygon points="160,392 170.0,396.5 170.0,387.5" fill="#0ca30c"/>
+<text x="430" y="400.0" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="400" dominant-baseline="text-before-edge" fill="#0ca30c">最终回答回到你的微信会话</text>
+<rect x="56" y="430" width="520" height="128" rx="12" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<rect x="56" y="430" width="6" height="128" rx="3" fill="#eb6834" stroke="none" stroke-width="1"/>
+<text x="76" y="444.0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">缺少信息时</text>
+<text x="76" y="478" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">先追问：哪一夜、哪台望远镜、</text>
+<text x="76" y="501" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">哪个目标、什么时间范围</text>
+<rect x="624" y="430" width="520" height="128" rx="12" fill="#ffffff" stroke="#e1e0d9" stroke-width="1"/>
+<rect x="624" y="430" width="6" height="128" rx="3" fill="#d03b3b" stroke="none" stroke-width="1"/>
+<text x="644" y="444.0" font-family="Microsoft YaHei, sans-serif" font-size="19" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">数据源失败时</text>
+<text x="644" y="478" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">区分三种情况：没有数据 / 取不到 /</text>
+<text x="644" y="501" font-family="Microsoft YaHei, sans-serif" font-size="14.5" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">解析失败，不写成一句「没有」</text>
+<text x="56" y="600.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">回答不是凭空写的：它来自刚才查到的数据，所以必须带来源和时刻。</text>
+<text x="56" y="636.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">同一句话在不同时刻的答案可能不同，先看你需要的是不是那个时点。</text>
+<polyline points="56,728 1144,728" fill="none" stroke="#e1e0d9" stroke-width="1" stroke-linejoin="round"/>
+<text x="56" y="744.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="400" dominant-baseline="text-before-edge" fill="#898781">公开示意图 · 不含主机名、地址或个人信息</text>
+</svg>

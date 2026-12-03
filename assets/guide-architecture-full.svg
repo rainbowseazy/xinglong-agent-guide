@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1360" viewBox="0 0 1800 1360"><rect width="100%" height="100%" fill="#FCFCFB"/>
+<text x="56" y="26.0" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="600" dominant-baseline="text-before-edge" fill="#526173">XINGLONG OBSERVATORY  /  AGENT PLATFORM</text>
+<text x="56" y="62.0" font-family="Microsoft YaHei, sans-serif" font-size="43" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">兴隆观测站智能体平台</text>
+<text x="56" y="123.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">以岗位承接连续业务，以共享技能复用专业能力</text>
+<rect x="1480" y="62" width="161.4921875" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="1491" y="66.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">01 / LOGICAL VIEW</text>
+<polyline points="56,164 1744,164" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round"/>
+<text x="1360" y="166.0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="600" dominant-baseline="text-before-edge" fill="#526173">横向支撑与边界</text>
+<rect x="56" y="188" width="1276" height="176" rx="16" fill="#F2F5F9" stroke="none" stroke-width="1"/>
+<text x="80" y="210.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#2A78D6">01 / ACCESS</text>
+<text x="80" y="238.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">入口与身份</text>
+<text x="80" y="276" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">渠道进入</text>
+<text x="80" y="300" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">可信主体绑定</text>
+<rect x="260" y="208" width="514" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="676.0" y="222" width="82.0" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="687.0" y="226.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">已有基线</text>
+<text x="278" y="224.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">Web · Control UI</text>
+<text x="278" y="256" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">SSH 转发 + 同机身份代理</text>
+<rect x="794" y="208" width="514" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="1210.0" y="222" width="82.0" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="1221.0" y="226.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">部分已验</text>
+<text x="812" y="224.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">微信 · iLink 私聊</text>
+<text x="812" y="256" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">入站路由与部分投递已实测</text>
+<polyline points="517,280 517,296" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="1051,280 1051,296" fill="none" stroke="#CBD5E1" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="260" y="296" width="1048" height="48" rx="10" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="282" y="310.0" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#182536">可信身份与岗位绑定   ·   微信 / Web 不默认互通   ·   模型不自报授权身份</text>
+<rect x="56" y="400" width="1276" height="108" rx="16" fill="#F2F5F9" stroke="none" stroke-width="1"/>
+<text x="80" y="422.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#2A78D6">02 / HARNESS</text>
+<text x="80" y="450.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">执行底座</text>
+<rect x="260" y="418" width="1048" height="72" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="1210.0" y="432" width="82.0" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="1221.0" y="436.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">已有基线</text>
+<text x="278" y="434.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">OpenClaw Gateway</text>
+<text x="278" y="466" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">会话与上下文  /  模型路由  /  工具执行策略  /  成熟 Harness 扩展点</text>
+<rect x="56" y="544" width="1276" height="210" rx="16" fill="#F2F5F9" stroke="none" stroke-width="1"/>
+<text x="80" y="566.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#2A78D6">03 / ROLES</text>
+<text x="80" y="594.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">八岗智能体</text>
+<text x="80" y="632" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">岗位配置已部署</text>
+<text x="80" y="656" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">业务待逐岗验收</text>
+<rect x="260" y="562" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="278" y="578.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">天文值班</text>
+<text x="278" y="610" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">计划 · ToO · 总结</text>
+<rect x="526" y="562" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="544" y="578.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">技术值班</text>
+<text x="544" y="610" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">状态 · 交接 · 报表</text>
+<rect x="792" y="562" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="810" y="578.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">科普科教</text>
+<text x="810" y="610" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">预约 · 提醒 · 交接</text>
+<rect x="1058" y="562" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1076" y="578.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">观测助手</text>
+<text x="1076" y="610" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">准备 · 上传 · 报表</text>
+<rect x="260" y="650" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="278" y="666.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">远程台</text>
+<text x="278" y="698" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">状态 · 受控任务</text>
+<rect x="526" y="650" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="544" y="666.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">观测用户</text>
+<text x="544" y="698" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">班车 · 计划 · 数据</text>
+<rect x="792" y="650" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="810" y="666.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">兴隆科研</text>
+<text x="810" y="698" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">检索 · 分析 · 来源</text>
+<rect x="1058" y="650" width="250" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1076" y="666.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">平台管理</text>
+<text x="1076" y="698" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">状态 · 订阅 · 排障</text>
+<rect x="56" y="790" width="1276" height="190" rx="16" fill="#F2F5F9" stroke="none" stroke-width="1"/>
+<text x="80" y="812.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#2A78D6">04 / SKILLS</text>
+<text x="80" y="840.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">共享专业能力</text>
+<text x="80" y="878" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">一份能力，多岗复用</text>
+<text x="80" y="902" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">按需后台委派</text>
+<rect x="260" y="804" width="340" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="278" y="820.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">站务与天气</text>
+<text x="278" y="852" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">站情证据 · 值班 · 气象</text>
+<rect x="614" y="804" width="340" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="632" y="820.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">观测计划与图表</text>
+<text x="632" y="852" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">几何窗口 · 计划草案 · 证认图</text>
+<rect x="968" y="804" width="340" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="986" y="820.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">天体、巡天与文献</text>
+<text x="986" y="852" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">跨档案只读查询与引用</text>
+<rect x="260" y="888" width="340" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="278" y="904.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">告警、EP 与 ToO</text>
+<text x="278" y="936" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">告警只读 · ToO 规则辅助</text>
+<rect x="614" y="888" width="340" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="632" y="904.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">数据、光谱与产物</text>
+<text x="632" y="936" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">观测元数据 · 光谱作业 · EP 只读</text>
+<rect x="968" y="888" width="340" height="74" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="986" y="904.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">晨报与用户服务</text>
+<text x="986" y="936" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">晨报已有实测；其余依赖源接口</text>
+<rect x="56" y="1016" width="1276" height="110" rx="16" fill="#F2F5F9" stroke="none" stroke-width="1"/>
+<text x="80" y="1038.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#2A78D6">05 / EXECUTION</text>
+<text x="80" y="1066.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">受控执行</text>
+<rect x="260" y="1032" width="340" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="278" y="1048.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">查询与科学计算</text>
+<text x="278" y="1080" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">真实来源 · 确定性数值</text>
+<rect x="614" y="1032" width="340" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="632" y="1048.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">数据与长作业</text>
+<text x="632" y="1080" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">岗位范围 · 每作业能力令牌</text>
+<rect x="968" y="1032" width="340" height="76" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="986" y="1048.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">业务写入与外发</text>
+<text x="986" y="1080" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">GCN 仅本地草稿校验；人工外发</text>
+<rect x="56" y="1162" width="1276" height="90" rx="16" fill="#F2F5F9" stroke="none" stroke-width="1"/>
+<text x="80" y="1184.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="600" dominant-baseline="text-before-edge" fill="#2A78D6">06 / SOURCES</text>
+<text x="80" y="1212.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">系统与数据</text>
+<rect x="260" y="1180" width="1048" height="54" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="282" y="1197.0" font-family="Microsoft YaHei, sans-serif" font-size="20" font-weight="400" dominant-baseline="text-before-edge" fill="#182536">站内 HTTP   /   aspired   /   eppi   /   国际天文数据与文献   /   源方业务接口</text>
+<polyline points="784,367 784,397" fill="none" stroke="#718095" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="784,397 788.0,388.0 780.0,388.0" fill="#718095"/>
+<polyline points="784,511 784,541" fill="none" stroke="#718095" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="784,541 788.0,532.0 780.0,532.0" fill="#718095"/>
+<polyline points="784,757 784,787" fill="none" stroke="#718095" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="784,787 788.0,778.0 780.0,778.0" fill="#718095"/>
+<polyline points="784,983 784,1013" fill="none" stroke="#718095" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="784,1013 788.0,1004.0 780.0,1004.0" fill="#718095"/>
+<polyline points="784,1129 784,1159" fill="none" stroke="#718095" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="784,1159 788.0,1150.0 780.0,1150.0" fill="#718095"/>
+<rect x="1360" y="188" width="384" height="232" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="208.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">模型服务</text>
+<rect x="1638" y="206" width="52.0" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="1649" y="210.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">基线</text>
+<text x="1382" y="258" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">DeepSeek 云：默认主模型</text>
+<text x="1382" y="292" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">SGLang：本地回退与备用网关</text>
+<text x="1382" y="326" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">Ollama：手动冷备，与本地互斥</text>
+<text x="1382" y="360" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">自动故障切换未实测</text>
+<rect x="1360" y="448" width="384" height="246" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="470.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">安全与资源边界</text>
+<rect x="1382" y="510" width="162.0" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="1393" y="514.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">角色授权 + 作业令牌</text>
+<text x="1382" y="560" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">固定岗位启动器；限制数据与动作</text>
+<text x="1382" y="589" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">作业令牌不等于可信个人身份</text>
+<text x="1382" y="618" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">岗位与会话分开不等于个人隔离</text>
+<text x="1382" y="647" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">无个人级 ACL 或个人审计</text>
+<rect x="1360" y="722" width="384" height="190" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="744.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">验证与溯源</text>
+<text x="1382" y="793" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">科学单位、时间、质量字段</text>
+<text x="1382" y="819" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">来源、输入、参数、版本、哈希</text>
+<text x="1382" y="845" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">真实产物与结论回链</text>
+<text x="1382" y="871" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">模型目视读图不作为定量测量</text>
+<rect x="1360" y="940" width="384" height="190" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1382" y="962.0" font-family="Microsoft YaHei, sans-serif" font-size="23" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">调度、反馈与管理</text>
+<text x="1382" y="1009" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">网关原生调度；岗位级订阅审批</text>
+<text x="1382" y="1035" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">部分微信投递、交班与补跑实测</text>
+<text x="1382" y="1061" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">配置化模块复用，不另建网关</text>
+<text x="1382" y="1087" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">反馈自动通知已接；分派待联调</text>
+<rect x="1360" y="1162" width="384" height="90" rx="16" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="1382" y="1178.0" font-family="Microsoft YaHei, sans-serif" font-size="21" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">能力发现</text>
+<text x="1382" y="1214.0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">岗位菜单与门户展示共用能力来源</text>
+<polyline points="56,1280 1744,1280" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round"/>
+<text x="56" y="1296.0" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">阅读提示：分层表示职责，岗位卡片不表示业务均已接入或通过验收。实测访问链与未接部分见图 2。</text>
+<text x="56" y="1325.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#718095">架构修订：2026-11-30  ·  留存生产证据截至 2026-11-30  ·  在线只读复核模型与容器；未做业务复验</text>
+</svg>
