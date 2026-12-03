@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800"><rect width="100%" height="100%" fill="#fcfcfb"/>
-<text x="56" y="26.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="600" dominant-baseline="text-before-edge" fill="#898781">兴隆观测站  /  智能体使用说明  ·  示意图</text>
+<text x="56" y="26.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="600" dominant-baseline="text-before-edge" fill="#898781">兴隆观测站  /  天文智能体平台  ·  示意图</text>
 <text x="56" y="56.0" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">它跑在哪里</text>
 <text x="56" y="108.0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">用户只通过微信入口访问；平台服务器在站内；数据源保持原有归属，只读不改</text>
 <polyline points="56,152 1144,152" fill="none" stroke="#e1e0d9" stroke-width="1" stroke-linejoin="round"/>

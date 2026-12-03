@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1360" viewBox="0 0 1800 1360"><rect width="100%" height="100%" fill="#FCFCFB"/>
 <text x="56" y="26.0" font-family="Microsoft YaHei, sans-serif" font-size="14" font-weight="600" dominant-baseline="text-before-edge" fill="#526173">XINGLONG OBSERVATORY  /  AGENT PLATFORM</text>
-<text x="56" y="62.0" font-family="Microsoft YaHei, sans-serif" font-size="43" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">兴隆观测站智能体平台</text>
+<text x="56" y="62.0" font-family="Microsoft YaHei, sans-serif" font-size="43" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">兴隆观测站天文智能体平台</text>
 <text x="56" y="123.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">以岗位承接连续业务，以共享技能复用专业能力</text>
 <rect x="1480" y="62" width="161.4921875" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
 <text x="1491" y="66.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">01 / LOGICAL VIEW</text>
@@ -145,5 +145,5 @@
 <text x="1382" y="1214.0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">岗位菜单与门户展示共用能力来源</text>
 <polyline points="56,1280 1744,1280" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-linejoin="round"/>
 <text x="56" y="1296.0" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">阅读提示：分层表示职责，岗位卡片不表示业务均已接入或通过验收。实测访问链与未接部分见图 2。</text>
-<text x="56" y="1325.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#718095">架构修订：2026-11-30  ·  留存生产证据截至 2026-11-30  ·  在线只读复核模型与容器；未做业务复验</text>
+<text x="56" y="1325.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#718095">架构修订：2026-12-03  ·  留存生产证据与部署记录截至 2026-12-03；未做全量业务复验</text>
 </svg>

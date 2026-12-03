@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760"><rect width="100%" height="100%" fill="#fcfcfb"/>
-<text x="56" y="26.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="600" dominant-baseline="text-before-edge" fill="#898781">兴隆观测站  /  智能体使用说明  ·  示意图</text>
+<text x="56" y="26.0" font-family="Microsoft YaHei, sans-serif" font-size="13" font-weight="600" dominant-baseline="text-before-edge" fill="#898781">兴隆观测站  /  天文智能体平台  ·  示意图</text>
 <text x="56" y="56.0" font-family="Microsoft YaHei, sans-serif" font-size="34" font-weight="600" dominant-baseline="text-before-edge" fill="#0b0b0b">主动推送怎么来</text>
 <text x="56" y="108.0" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#52514e">定时器到点生成内容 → 按绑定关系分发 → 微信入口；排程不等于送达</text>
 <polyline points="56,152 1144,152" fill="none" stroke="#e1e0d9" stroke-width="1" stroke-linejoin="round"/>

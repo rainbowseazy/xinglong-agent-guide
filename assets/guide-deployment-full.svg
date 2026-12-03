@@ -23,8 +23,8 @@
 <text x="1152" y="204.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">微信 · iLink 私聊</text>
 <text x="1152" y="236" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">入站：按绑定到岗位，八岗已逐一换绑测试</text>
 <text x="1152" y="262" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">出站：定时投递有实收；多 bot 扇出已联调</text>
-<rect x="56" y="340" width="1010" height="700" rx="20" fill="#F2F5F9" stroke="#CBD5E1" stroke-width="1"/>
-<rect x="1134" y="340" width="610" height="700" rx="20" fill="#F2F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="56" y="340" width="1010" height="720" rx="20" fill="#F2F5F9" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="1134" y="340" width="610" height="720" rx="20" fill="#F2F5F9" stroke="#CBD5E1" stroke-width="1"/>
 <text x="80" y="364.0" font-family="Microsoft YaHei, sans-serif" font-size="30" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">本项目平台主机</text>
 <text x="80" y="407.0" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">生产 Gateway 容器 · 本项目配置与数据适配</text>
 <text x="1158" y="364.0" font-family="Microsoft YaHei, sans-serif" font-size="28" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">科研生产主机</text>
@@ -48,13 +48,15 @@
 <text x="98" y="638" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">本地 ext4：运行状态</text>
 <text x="98" y="664" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">NFS：代码 / 配置 / 技能 / 备份</text>
 <text x="98" y="690" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">状态不放 NFS</text>
-<rect x="576" y="590" width="466" height="205" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="576" y="590" width="466" height="235" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 <text x="594" y="606.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">技能、工具与作业适配</text>
 <text x="594" y="636" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">角色级授权 + 每作业令牌</text>
 <text x="594" y="664" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">两岗可只读全站观测元数据</text>
 <text x="594" y="692" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">① 光谱：受控调用；按令牌取回产物</text>
 <text x="594" y="720" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">② EP：只读获取既有产物，不跑处理</text>
 <text x="594" y="748" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">③ N09/obsdata：私有 socket 只读 worker</text>
+<text x="594" y="776" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">④ kb-contrib：独立 worker（真实微信未验收）</text>
+<text x="594" y="804" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">⑤ allsky-vision：内网云况服务（阈值待标定）</text>
 <polyline points="315,549 315,590" fill="none" stroke="#526173" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="315,590 319.0,581.0 311.0,581.0" fill="#526173"/>
 <polyline points="809,549 809,590" fill="none" stroke="#526173" stroke-width="2" stroke-linejoin="round"/>
@@ -64,18 +66,18 @@
 <text x="98" y="824" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">默认 DeepSeek 云（11-29 起）</text>
 <text x="98" y="850" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">回退 SGLang；Ollama 手动冷备</text>
 <text x="98" y="876" font-family="Microsoft YaHei, sans-serif" font-size="17" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">晨报备用网关本地；自动切换未实测</text>
-<rect x="576" y="817" width="466" height="89" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-<rect x="944.0" y="831" width="82.0" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
-<text x="955.0" y="835.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">既有部署</text>
-<text x="594" y="833.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">独立资源门户</text>
-<text x="594" y="865" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">内网可用；经既有技能集成</text>
+<rect x="576" y="845" width="466" height="89" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<rect x="944.0" y="859" width="82.0" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
+<text x="955.0" y="863.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">既有部署</text>
+<text x="594" y="861.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">独立资源门户</text>
+<text x="594" y="893" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">内网可用；经既有技能集成</text>
 <polyline points="80,514 68,514 68,841 80,841" fill="none" stroke="#526173" stroke-width="2" stroke-linejoin="round"/>
 <polygon points="80,841 71.0,837.0 71.0,845.0" fill="#526173"/>
-<polyline points="809,795 809,817" fill="none" stroke="#526173" stroke-width="2" stroke-linejoin="round"/>
-<polygon points="809,817 813.0,808.0 805.0,808.0" fill="#526173"/>
-<rect x="80" y="930" width="962" height="82" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
-<text x="98" y="946.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">DSH 独立支线</text>
-<text x="98" y="978" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">手机连接其自身 agent；不接本项目技能与 OpenClaw 审批链。</text>
+<polyline points="809,825 809,845" fill="none" stroke="#526173" stroke-width="2" stroke-linejoin="round"/>
+<polygon points="809,845 813.0,836.0 805.0,836.0" fill="#526173"/>
+<rect x="80" y="955" width="962" height="82" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+<text x="98" y="971.0" font-family="Microsoft YaHei, sans-serif" font-size="22" font-weight="600" dominant-baseline="text-before-edge" fill="#182536">DSH 独立支线</text>
+<text x="98" y="1003" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">手机连接其自身 agent；不接本项目技能与 OpenClaw 审批链。</text>
 <rect x="1158" y="444" width="562" height="104" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
 <rect x="1652.0" y="458" width="52.0" height="28" rx="8" fill="#EDF4FD" stroke="none" stroke-width="1"/>
 <text x="1663.0" y="462.0" font-family="Microsoft YaHei, sans-serif" font-size="15" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">只读</text>
@@ -144,6 +146,6 @@
 <polyline points="390,1320 436,1320" fill="none" stroke="#526173" stroke-width="2" stroke-linejoin="round" stroke-dasharray="7 5"/>
 <polygon points="436,1320 427.0,1316.0 427.0,1324.0" fill="#526173"/>
 <text x="450" y="1308.0" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">目标 / 待验证接入</text>
-<text x="730" y="1308.0" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">微信六岗无常设绑定；定时实收不等于全部接收人和数据源通过验收。</text>
-<text x="56" y="1344.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#718095">架构修订：2026-11-30  ·  留存生产证据截至 2026-11-30  ·  在线只读复核模型与容器；未做业务复验</text>
+<text x="730" y="1308.0" font-family="Microsoft YaHei, sans-serif" font-size="18" font-weight="400" dominant-baseline="text-before-edge" fill="#526173">微信六岗无常设绑定，天文值班已有多个常设 bot；定时实收不等于全部接收人和数据源通过验收。</text>
+<text x="56" y="1344.0" font-family="Microsoft YaHei, sans-serif" font-size="16" font-weight="400" dominant-baseline="text-before-edge" fill="#718095">架构修订：2026-12-03  ·  留存生产证据与部署记录截至 2026-12-03；未做全量业务复验</text>
 </svg>
