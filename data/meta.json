@@ -1,12 +1,13 @@
 {
   "capability_count": 24,
-  "content_sha256": "e248d653e101c0d181163113d78a0e26ec3e2588aa45d96a392d4be8b906ceb5",
+  "content_sha256": "86a36f78369ba842678b8a953700223bb16a03f1f30e6e2563942472fa6c2d4d",
   "generator": "guide/1.0",
-  "input_fingerprint": "0c1728f286c6e9f6c8cb909c0a437e720024d60719236cb09eb730795958bd83",
+  "input_fingerprint": "aa2c4f218cf357d86bb2d10d717638b29c87d7c78730f414cc0d62962b08939a",
   "pages": [
     ".nojekyll",
     "404.html",
     "README.md",
+    "access.html",
     "architecture.html",
     "capabilities.html",
     "faq.html",
