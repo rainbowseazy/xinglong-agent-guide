@@ -1,8 +1,8 @@
 {
   "capability_count": 24,
-  "content_sha256": "86a36f78369ba842678b8a953700223bb16a03f1f30e6e2563942472fa6c2d4d",
+  "content_sha256": "39116cc52723e729860f6267e1adbc01a3e6c18425d9e456d378ab25cd2bdbbc",
   "generator": "guide/1.0",
-  "input_fingerprint": "aa2c4f218cf357d86bb2d10d717638b29c87d7c78730f414cc0d62962b08939a",
+  "input_fingerprint": "617aa8c9f5ca8cbb647ad43244476366fb5db307146a34f60b0e2ea2ca2eed39",
   "pages": [
     ".nojekyll",
     "404.html",
@@ -24,7 +24,8 @@
     "roles/platform-admin.html",
     "roles/remote-observe.html",
     "roles/research.html",
-    "safety.html"
+    "safety.html",
+    "wishes.html"
   ],
   "role_count": 8,
   "schema_version": "xlguide.site/1",

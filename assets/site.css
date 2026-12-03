@@ -174,6 +174,42 @@ p { margin: 0 0 12px; }
 .badge.internal { color: var(--blue); background: var(--blue-soft); }
 .badge.building { color: var(--amber); background: var(--amber-soft); }
 
+.tpl-wrap { position: relative; margin: 14px 0 8px; }
+.tpl {
+  margin: 0; padding: 14px 16px; border-radius: 12px;
+  background: var(--gray-soft); color: var(--ink);
+  font: 14px/1.75 ui-monospace, SFMono-Regular, Menlo, Consolas, "Microsoft YaHei", monospace;
+  white-space: pre-wrap; word-break: break-word;
+  padding-right: 82px;
+}
+.tpl-wrap .copy { position: absolute; right: 10px; top: 10px; }
+
+.wish-legend { display: grid; gap: 8px; margin-top: 16px; }
+.legend-row { display: flex; align-items: center; gap: 10px; }
+.legend-row .wish-status { min-width: 74px; text-align: center; }
+.legend-text { color: var(--sub); font-size: 14px; }
+
+.wish-list { display: grid; gap: 10px; }
+.wish {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: var(--radius); padding: 14px 16px; box-shadow: var(--shadow);
+}
+.wish-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.wish-head h3 { font-size: 17px; margin: 0; }
+.wish p { margin: 8px 0 0; color: var(--sub); font-size: 14.5px; }
+.wish-meta { color: var(--muted) !important; font-size: 12.5px !important; }
+.wish-status {
+  display: inline-block; flex: none; padding: 2px 9px; border-radius: 999px;
+  font-size: 12px; font-weight: 600; white-space: nowrap;
+}
+.wish-status.done { color: var(--green); background: var(--green-soft); }
+.wish-status.scheduled { color: var(--blue); background: var(--blue-soft); }
+.wish-status.review { color: var(--amber); background: var(--amber-soft); }
+.wish-status.queued { color: var(--muted); background: var(--gray-soft); }
+.wish-status.declined { color: var(--muted); background: var(--gray-soft); text-decoration: line-through; }
+.empty { color: var(--muted); background: var(--gray-soft); padding: 14px 16px; border-radius: 12px; }
+.wish-teaser { background: var(--blue-soft); border-radius: var(--radius); border-top: 0; padding: 22px 18px; }
+
 .access-steps { display: grid; gap: 12px; }
 .access-step {
   display: flex; gap: 16px; align-items: flex-start;
