@@ -1,8 +1,8 @@
 {
   "capability_count": 25,
-  "content_sha256": "32ae7795fb5b71f928f6c16badd2facd875dec2c7d30a2705b91bf8f824c0ddd",
+  "content_sha256": "7d0eceaab7dac4a8591c5a58db9094d50b185fe8da8b272e31162e47e7dfdc64",
   "generator": "guide/1.0",
-  "input_fingerprint": "d365be8c29ea6dc4f0baf774cb8e83183677e854bcda8974844a150eaa513635",
+  "input_fingerprint": "cf2b84f0d98c89554542e1b44c4370c94f61470e0a2a89128e9f2a85c08d5fdf",
   "pages": [
     ".nojekyll",
     "404.html",
