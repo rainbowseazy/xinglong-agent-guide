@@ -1,8 +1,8 @@
 {
   "capability_count": 26,
-  "content_sha256": "66629caec11730468bb0f6d9f1d92b75f49b1cdd21a50cac1de18a7b0a003fe3",
+  "content_sha256": "abb2daf41460c60a4f7b2875aba8c0abb63c514cca988046350f4b7daeb43a88",
   "generator": "guide/1.0",
-  "input_fingerprint": "e0d80cfd14bcc07038a620bfbb37ecbb3fe93e84df8797597a90ff2403566890",
+  "input_fingerprint": "692a75815d2fab9aef8ac1b923155387677dcdeabce8c06ed2c96a5a34c8545a",
   "pages": [
     ".nojekyll",
     "404.html",
@@ -31,5 +31,5 @@
   "role_count": 8,
   "schema_version": "xlguide.site/1",
   "source_kind": "live",
-  "source_snapshot_at": "2026-12-04T19:07:32+00:00"
+  "source_snapshot_at": "2026-12-04T19:34:46+00:00"
 }
