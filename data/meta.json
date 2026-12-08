@@ -1,6 +1,6 @@
 {
   "capability_count": 28,
-  "content_sha256": "abafa681a4ebbef9ff8d37e5c72441f664f0c134a8f81baa0d0590050a0e34db",
+  "content_sha256": "2a0e0176d2510c48a678df4724e13c3f00fd40accd050c377931583495eb99c5",
   "generator": "guide/1.0",
   "input_fingerprint": "9f39cc85664751d7853a268404f7933c4baf7c80490d864c58051a3c04e6610f",
   "pages": [
@@ -31,5 +31,5 @@
   "role_count": 8,
   "schema_version": "xlguide.site/1",
   "source_kind": "live",
-  "source_snapshot_at": "2026-12-08T05:46:34+00:00"
+  "source_snapshot_at": "2026-12-08T06:30:48+00:00"
 }
